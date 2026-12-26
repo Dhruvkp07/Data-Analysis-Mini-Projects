@@ -6,3 +6,11 @@ the data has been meticulously cleaned and organized to serve both seasoned agri
 Sorghum is a critical global crop for food, feed, and industrial use.
 This dataset tracks key indicators like Beginning Stocks, Production, Imports, Domestic Use, and Exports, 
 allowing for deep time-series analysis of agricultural trends in the United States.
+
+Run the analysis locally
+------------------------
+
+Follow the setup in the repository README, then open
+`sorghum_annual_supply_disappearance.ipynb` in Jupyter and run all cells.
+The notebook loads the CSV beside it. In Google Colab, upload the bundled
+CSV to the session's working directory before running the notebook.
